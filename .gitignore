@@ -1,0 +1,38 @@
+# Environment variables / secrets
+.env
+*.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Streamlit
+.streamlit/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor/IDE
+.vscode/
+.idea/
+
+# Uploaded / generated data (avoid committing user data or exports)
+*.csv
+*.xlsx
+*.xls
+business_intelligence_report.md
+
+# Keep the sample dataset despite the rule above
+!sample_sales_data.csv
